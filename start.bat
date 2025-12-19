@@ -1,0 +1,3 @@
+@echo off
+echo Starting Driver Payments Module...
+npm run dev
